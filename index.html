@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+<title>FAQ accordéon</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main class="faq">
+        <h1 class="faq--title">
+            <img src="images/icon-star.svg" alt="">
+            FAQ 
+        </h1>
+
+        <ul class="faq--list">
+            <li class="faq--item is-open">
+                <h2>
+                    <button class="faq--question" type="button" aria-expanded="true" aria-controls="reponse-1">
+                        <span>Qu'est-ce que Frontend Mentor, et en quoi ça peut m'aider ?</span>
+                        <img class="faq--icon" src="images/icon-minus.svg" alt="">
+                    </button>
+                </h2>
+                <p class="faq--answer" id="reponse-1">
+                    Frontend Mentor propose des défis de code réalistes pour aider les développeurs à progresser en HTML, CSS et JavaScript.
+                    Les défis conviennent à tous les niveaux, et sont parfaits pour construire un portfolio.
+                </p>
+            </li>
+
+            <li class="faq--item">
+                <h2>
+                    <button class="faq--question" type="button" aria-expanded="false" aria-controls="reponse-2">
+                        <span>Est-ce que Frontend Mentor est gratuit ?</span>
+                        <img class="faq--icon" src="images/icon-plus.svg" alt="">
+                    </button>
+                </h2>
+                <p class="faq--answer" id="reponse-2">
+                    Oui, Frontend Mentor propose des défis gratuits et des défis premium, l'offre gratuit donnant déjà accès à toute une variété de projets adaptés à tous les niveaux.
+                </p>
+            </li>
+
+            <li class="faq--item">
+                <h2>
+                    <button class="faq--question" type="button" aria-expanded="false" aria-controls="reponse-3">
+                        <span>Est-ce que je peux utiliser les projets Frontend Mentor dans mon Portfolio ?</span>
+                        <img class="faq--icon" src="images/icon-plus.svg" alt="">
+                    </button>
+                </h2>
+                <p class="faq--answer" id="reponse-3">
+                    Oui, tu peux ajouter à ton portfolio les projets que tu as réalisés. C'est une bonne façon de montrer tes compétences.
+                </p>
+            </li>
+
+            <li class="faq--item">
+                <h2>
+                    <button class="faq--question" type="button" aria-expanded="false" aria-controls="reponse-4">
+                        <span>Comment obtenir de l'aide si je suis bloqué sur un projet Frontend Mentor ?</span>
+                        <img class="faq--icon" src="images/icon-plus.svg" alt="">
+                    </button>
+                </h2>
+                <p class="faq--answer" id="reponse-4">
+                    Tu peux demander de l'aide à la communauté Frontend Mentor, en décrivant précisément ce qui te bloque et en partageant ton code.
+                </p>
+            </li>
+        </ul>
+    </main>
+    
+
+</body>
+<script src="script.js"></script>
+</html>
